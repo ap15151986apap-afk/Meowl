@@ -1,0 +1,85 @@
+body {
+    font-family: Arial, sans-serif; /* A common, readable font */
+    background-color: #f4f4f4; /* A light grey background */
+    color: #333; /* Dark grey text for readability */
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center content horizontally */
+}
+
+/* Style for the main heading */
+h1 {
+    width: 100000px;
+    background-color: brown;
+    font-family: "Meow Script", cursive; /* A more decorative font for the title */
+    font-size: 4rem; /* Increase the font size for emphasis */
+    color: #4a235a; /* A deep purple color */
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Style for the main content container */
+div {
+    max-width: 800px; /* Limit the width for better readability on large screens */
+    margin: 0 auto; /* Center the div on the page */
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 8px; /* Add rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    line-height: 1.6; /* Improve readability with more space between lines */
+    text-align: justify; /* Align text to create clean edges */
+}
+
+/* Style for the image */
+img {
+    width: 300px;
+    max-width: 100%; /* Ensure the image is responsive and doesn't overflow its container */
+    height: auto; /* Maintain the image's aspect ratio */
+    display: block; /* Remove any extra space below the image */
+    margin: 20px auto; /* Center the image and add vertical spacing */
+    border-radius: 50%; /* Give the image a circular shape */
+    border: 5px solid #d4c4e0; /* Add a border matching the color scheme */
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2); /* A glowing shadow effect */
+}
+
+h2{
+        width: 100000px;
+    background-color: brown;
+    font-family: "Meow Script", cursive; /* A more decorative font for the title */
+    font-size: 4rem;
+    color: #4a235a; /* A deep purple color */
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+h3{
+            width: 100000px;
+    background-color: brown;
+    font-family: "Meow Script", cursive; /* A more decorative font for the title */
+    font-size: 4rem;
+    color: #4a235a; /* A deep purple color */
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+h4{
+            width: 100000px;
+    background-color: brown;
+    font-family: "Meow Script", cursive; /* A more decorative font for the title */
+    font-size: 4rem;
+    color: #4a235a; /* A deep purple color */
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+h5{
+               width: 100000px;
+    background-color: brown;
+    font-family: "Meow Script", cursive; /* A more decorative font for the title */
+    font-size: 4rem;
+    color: #4a235a; /* A deep purple color */
+    margin-bottom: 20px;
+    text-align: center; 
+}
